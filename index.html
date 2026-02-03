@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Connector Execution UI</title>
+    <style>
+      * { box-sizing: border-box; margin: 0; padding: 0; }
+      body { font-family: system-ui, sans-serif; background: #0a0a0a; color: #fff; padding: 2rem; }
+      .container { max-width: 600px; margin: 0 auto; }
+      h1 { margin-bottom: 1rem; font-size: 1.5rem; }
+      .card { background: #1a1a1a; border-radius: 8px; padding: 1.5rem; margin-bottom: 1rem; }
+      .card h2 { font-size: 1rem; margin-bottom: 1rem; color: #888; }
+      button { background: #2563eb; color: white; border: none; padding: 0.75rem 1.5rem; border-radius: 6px; cursor: pointer; font-size: 1rem; margin: 0.25rem; }
+      button:hover { background: #1d4ed8; }
+      button:disabled { background: #333; cursor: not-allowed; }
+      .status { margin-top: 1rem; padding: 1rem; background: #222; border-radius: 4px; font-family: monospace; font-size: 0.875rem; white-space: pre-wrap; word-break: break-all; }
+      .success { border-left: 3px solid #22c55e; }
+      .error { border-left: 3px solid #ef4444; }
+      .pending { border-left: 3px solid #eab308; }
+      .address { font-family: monospace; font-size: 0.875rem; color: #888; }
+      input { background: #222; border: 1px solid #333; color: #fff; padding: 0.5rem; border-radius: 4px; width: 100%; margin-bottom: 0.5rem; }
+    </style>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
